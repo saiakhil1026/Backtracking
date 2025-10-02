@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Backtracking Algorithms Visualizer",
+  "description": "An interactive web application to explore and visualize classic backtracking algorithms like N-Queens, Sudoku, Maze Pathfinding, and 0/1 Knapsack step-by-step.",
+  "requestFramePermissions": []
+}
